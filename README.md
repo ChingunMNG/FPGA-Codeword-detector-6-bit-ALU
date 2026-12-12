@@ -1,8 +1,6 @@
 # FPGA Digital Design (Verilog, Basys 3)
 
-Coursework for the 3C7 digital design module (Trinity College Dublin): a lab, a Codeword detector, a 6 bit ALU implemented in Verilog on a Basys 3 (Artix-7) board with Vivado. Individual work.
-
-> **Keep this repository private unless the module coordinator confirms that publishing is allowed.** These are assessed assignments.
+ A lab, a Codeword detector, a 6 bit ALU implemented in Verilog on a Basys 3 (Artix-7) board with Vivado.
 
 ## Contents
 
