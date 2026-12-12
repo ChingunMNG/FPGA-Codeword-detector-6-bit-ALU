@@ -6,9 +6,9 @@
 
 | Folder | Topic |
 |---|---|
-| `lab-f/` | D-type flip-flop with reset, practical flip-flop on the board, 14-bit LFSR with a bit counter, LFSR on the board with a clock divider |
-| `assignment-1/` | 6-bit mini ALU: structural design with a ripple-carry adder, 8 functions (pass A, pass B, negate A, negate B, signed compare, XNOR, add, subtract), testbench, Basys 3 top level |
-| `assignment-2/` | LFSR codeword detector: 18-bit maximal-length LFSR, state-minimised Moore FSM, detection counter, 100 kHz clock enable |
+| | D-type flip-flop with reset, practical flip-flop on the board, 14-bit LFSR with a bit counter, LFSR on the board with a clock divider |
+| | 6-bit mini ALU: structural design with a ripple-carry adder, 8 functions (pass A, pass B, negate A, negate B, signed compare, XNOR, add, subtract), testbench, Basys 3 top level |
+| | LFSR codeword detector: 18-bit maximal-length LFSR, state-minimised Moore FSM, detection counter, 100 kHz clock enable |
 
 ### Codeword detector results
 
