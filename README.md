@@ -17,10 +17,6 @@
 - Timing met with 6.5 ns of worst-case slack.
 - Self-checking testbenches for the LFSR, the FSM and the full system.
 
-## What is not included
-
-- Course-supplied or third-party files: `debouncer.v` and `sevenseg.v` (supplied for Lab F), `adder.xdc` (supplied for Assignment 1) and `disp_hex_mux.v` (a textbook display driver, Listing 4.15). Designs that use them will not build until you add them.
-- Generated bitstreams (`*.bit`) and Vivado project files.
 
 ## Notes
 
